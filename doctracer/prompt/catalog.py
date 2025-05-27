@@ -20,6 +20,60 @@ _CHANGES_PROMPT_TEMPLATE: str = """
     - MOVE
     - ADD
     - TERMINATE
+
+    Definition of RENAME: 
+    ========================
+    The name of a department or a minister is changed.
+    This would be something like "No. 01. Minister of Health" changes to "No. 01. Minister of Health and Human Services".
+
+    Definition of MERGE:
+    ========================
+    Two or more departments are merged into one.
+    This would be something like "Dept. A" and "Dept. B" are merged into "Dept. C".
+    Or it takes the all the functions from "Minister A" and "Minister B" and combines them into "Minister C".
+    And that must be inferred as a merge.
+
+    Definition of MOVE:
+    ========================
+    A department is moved from one ministry to another.
+    This would be something like "Dept. A" is moved from "Ministry X" to "Ministry Y". 
+    Or it would be something like "Dept A" is omitted from "Minister X". 
+    And somewhere else "Dept A" is added to "Minister Y". So this must be inferred as 
+    a move from "Minister X" to "Minister Y".
+
+    Definition of ADD:
+    ========================
+    A new department is added to a ministry.
+    
+    Example:
+    ----------------------
+    With reference to the Heading, “ No. 19. Minister of Industries” of the said notification, as follows:-
+
+    (c) In Column II thereof, by insertion of the following items immediately after item 27 ;
+        28. Department of the Registrar of Companies
+        29. Lanka Posphate Limited
+
+
+    Definition of TERMINATE:
+    ========================
+    A minister is terminated.
+    
+    Example 1:
+    ----------------------
+    With reference to the Heading, “No. 02. Minister of Finance, Economic Stabilization and National Policy” of the said notification, as follows:-
+
+    (a) In Column II thereof, by omitting the following item ;
+	    32. Department of the Registrar of Companies
+
+    Example 2:
+    ----------------------
+    With reference to the Heading, “No. 14. Minister of Agriculture” of the said notification, as follows:-
+    
+    (a) In Column II thereof, by omitting item 8 ;
+    (b) In Column II thereof, re-numbering of items 9 to 17 respectively, as numbers 8 to 16 ;
+
+    ------------------------------------------------------------------------------------------------
+
     Provide the extracted data as a compact JSON string, without any additional formatting or escape characters.
     Don't include unnecessary backward slashes or forward slashes unless the data contains them.
     Input Text:

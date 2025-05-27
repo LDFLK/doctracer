@@ -37,13 +37,30 @@ classifiers = [
 dependencies = [
   "numpy>=1.21",
   "requests>=2.26",
-  "neo4j>=5.10.0"
+  "neo4j>=5.10.0",
+  "click>=8.1.3",
+  "pdf2image>=1.16.3",  # For PDF processing
+  "pdfplumber>=0.9.0",  # Since you're using pdf text extraction
+  "openai>=1.3.0",      # For OpenAI API integration
 ]
 
 # Optional dependencies for specific use cases
 [project.optional-dependencies]
-dev = ["pytest", "black", "flake8"]  # Development dependencies
-test = ["pytest", "coverage"]  # Testing dependencies
+dev = [
+    "pytest>=7.3.1",
+    "black>=23.3.0",
+    "flake8>=6.0.0",
+    "mypy>=1.3.0",
+    "isort>=5.12.0",
+    "pre-commit>=3.3.1",
+    "pytest-cov>=4.0.0",
+    "pylint>=2.17.3",
+]  # Development dependencies
+test = [
+    "pytest>=7.3.1",
+    "coverage>=7.2.3",
+    "pytest-cov>=4.0.0",
+]  # Testing dependencies
 
 # Relevant URLs for your project
 [project.urls]
