@@ -1,0 +1,11 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+neo4j==5.15.0
+pandas==2.1.4
+python-dotenv==1.0.0
+flask
+flask-cors==4.0.0
+deepdiff>=6.3.0
+gunicorn

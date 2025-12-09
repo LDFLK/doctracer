@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "gazette_id": "1905/4",
+    "gazette_published_date": "2015-03-09",
+    "gazette_published_by": "Authority",
+    "president": "Maithripala Sirisena",
+    "gazette_type": "Extraordinary",
+    "language": "English",
+    "pdf_url": "https://documents.gov.lk/view/extra-gazettes/2015/3/1905-04_E.pdf",
+    "parent_gazette": {
+      "gazette_id": "1897/15",
+      "published_date": "2015-01-18",
+      "pdf_url": "https://documents.gov.lk/view/extra-gazettes/2015/1/1897-15_E.pdf"
+    }
+  },
+  "changes": [
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "4",
+        "name": "Minister of Public Order, Disaster Management & Christian Affairs",
+        "column_no": "1",
+        "substituted_items": [
+          "18. Registration of Persons",
+          "19. All other subjects that come under the purview of Institutions listed in Column II",
+          "20. Supervision of the Institutions listed in Column II"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "4",
+        "name": "Minister of Public Order, Disaster Management & Christian Affairs",
+        "column_no": "2",
+        "added_content": [
+          "9. Department of Registration of Persons"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "4",
+        "name": "Minister of Public Order, Disaster Management & Christian Affairs",
+        "column_no": "3",
+        "added_content": [
+          "Registration of Persons Act, No. 32 of 1968"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "5",
+        "name": "Minister of Home Affairs & Fisheries",
+        "column_no": "1",
+        "deleted_sections": [
+          "3"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "5",
+        "name": "Minister of Home Affairs & Fisheries",
+        "column_no": "2",
+        "deleted_sections": [
+          "3"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "5",
+        "name": "Minister of Home Affairs & Fisheries",
+        "column_no": "3",
+        "deleted_sections": [
+          "Registration of Persons Act, No. 32 of 1968"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "6",
+        "name": "Minister of Food Security",
+        "column_no": "1",
+        "deleted_sections": [
+          "2",
+          "4"
+        ]
+      }
+    },
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "6",
+        "name": "Minister of Food Security",
+        "column_no": "1",
+        "substituted_items": [
+          "2. Ensure availability of food and other essential items",
+          "3. Ensure purchase of agricultural products at reasonable prices",
+          "4. All other subjects that come under the purview of institutions listed in Column II",
+          "5. Supervision of the institutions listed in Column II"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "6",
+        "name": "Minister of Food Security",
+        "column_no": "2",
+        "deleted_sections": [
+          "6",
+          "8",
+          "9",
+          "10"
+        ]
+      }
+    },
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "6",
+        "name": "Minister of Food Security",
+        "column_no": "2",
+        "substituted_items": [
+          "6. National Institute of Co-operative Development",
+          "7. Regional Economic Centers",
+          "8. Paddy Marketing Board"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "6",
+        "name": "Minister of Food Security",
+        "column_no": "3",
+        "deleted_sections": [
+          "Consumer Affairs Authority Act, No. 9 of 2003",
+          "Consumer Protection Act, No. 1 of 1979",
+          "Co-operative Wholesale Establishment Act"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "8",
+        "name": "Minister of Public Administration, Provincial Councils, Local Government & Democratic Governance",
+        "column_no": "1",
+        "deleted_sections": [
+          "5"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "8",
+        "name": "Minister of Public Administration, Provincial Councils, Local Government & Democratic Governance",
+        "column_no": "2",
+        "deleted_sections": [
+          "1"
+        ]
+      }
+    },
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "11",
+        "name": "Minister of Finance",
+        "column_no": "1",
+        "substituted_items": [
+          "17. Cadre management and advisory services and fixing of salaries",
+          "18. All other subjects that come under the purview of Institutions listed in Column II",
+          "19. Supervision of the institution listed in Column II"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "11",
+        "name": "Minister of Finance",
+        "column_no": "2",
+        "added_content": [
+          "36. Department of Management Services",
+          "37. Tax Appeals Commission"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "11",
+        "name": "Minister of Finance",
+        "column_no": "3",
+        "added_content": [
+          "Tax Appeals Commission Act, No. 23 of 2008"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "14",
+        "name": "Minister of Health & Indigenous Medicine",
+        "column_no": "2",
+        "added_content": [
+          "25. Sri Lanka Thriposha Ltd"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "18",
+        "name": "Minister of Housing & Samurdhi",
+        "column_no": "2",
+        "added_content": [
+          "16. National Engineering Research and Development Centre"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "21",
+        "name": "Minister of Tourism & Sports",
+        "column_no": "1",
+        "deleted_sections": [
+          "8",
+          "12"
+        ]
+      }
+    },
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "21",
+        "name": "Minister of Tourism & Sports",
+        "column_no": "1",
+        "substituted_items": [
+          "8. Encouragement of sports",
+          "9. Development of sports facilities",
+          "10. Sports education",
+          "11. All other subjects that come under the purview of Institutions listed in Column II",
+          "12. Supervision of Institutions referred in Column II"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "21",
+        "name": "Minister of Tourism & Sports",
+        "column_no": "2",
+        "deleted_sections": [
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "21",
+        "name": "Minister of Tourism & Sports",
+        "column_no": "2",
+        "substituted_items": [
+          "9. Ape Gama",
+          "10. Department of Sports Development",
+          "11. Sugathadasa National Sports Complex Authority",
+          "12. National Institute of Sports Science",
+          "13. National Sports Council",
+          "14. Institute of Sports Medicine",
+          "15. Sri Lanka Anti-doping Agency"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "21",
+        "name": "Minister of Tourism & Sports",
+        "column_no": "3",
+        "deleted_sections": [
+          "National Crafts Council and Allied Institutions Act, No. 35 of 1982",
+          "National Crafts Council and Allied Institutions (Special Provisions) Act, No. 4 of 1996"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "21",
+        "name": "Minister of Tourism & Sports",
+        "column_no": "3",
+        "added_content": [
+          "Convention against Doping in Sports Act, No. 33 of 2013"
+        ]
+      }
+    },
+    {
+      "operation_type": "UPDATE",
+      "details": {
+        "number": "23",
+        "name": "Minister of Industry & Commerce",
+        "column_no": "1",
+        "substituted_items": [
+          "11. Development and promotion of national crafts and arts",
+          "12. Development and popularization of designs for Sri Lanka handicraft industry",
+          "13. Formulation and implementation of National Price Policy pertaining to consumer goods",
+          "14. Implement measures for consumer protection",
+          "15. All other subjects that come under the purview of institutions listed in Column II",
+          "16. Supervision of the Institutions listed in Column II"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "23",
+        "name": "Minister of Industry & Commerce",
+        "column_no": "2",
+        "added_content": [
+          "33. Sri Lanka Handicrafts Board (Laksala)",
+          "34. National Design Center",
+          "35. National Craft Council",
+          "36. Consumer Affairs Authority",
+          "37. Lanka Sathosa Ltd",
+          "38. Lanka General Trading Company Ltd",
+          "39. Co-operative Wholesale Establishment"
+        ]
+      }
+    },
+    {
+      "operation_type": "INSERTION",
+      "details": {
+        "number": "23",
+        "name": "Minister of Industry & Commerce",
+        "column_no": "3",
+        "added_content": [
+          "National Crafts Council and Allied Institutions Act, No. 35 of 1982",
+          "National Crafts Council and Allied Institutions (Special Provisions) Act, No. 4 of 1996",
+          "Consumer Affairs Authority Act, No. 9 of 2003",
+          "Consumer Protection Act, No. 1 of 1979",
+          "Co-operative Wholesale Establishment Act"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "26",
+        "name": "Minister of Education",
+        "column_no": "2",
+        "deleted_sections": [
+          "11"
+        ]
+      }
+    },
+    {
+      "operation_type": "DELETION",
+      "details": {
+        "number": "26",
+        "name": "Minister of Education",
+        "column_no": "3",
+        "deleted_sections": [
+          "National Education Commission Act, No. 19 of 1991"
+        ]
+      }
+    }
+  ]
+}
